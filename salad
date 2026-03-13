@@ -1,0 +1,50 @@
+import math
+
+def main():
+    # cite your source
+    print("The following recipe comes from https://www.loveandlemons.com/fruit-salad-recipe/")
+
+    # prompt the user
+    print("How many people are you serving?")
+
+    # collect user input
+    servingSize = input()
+
+    # turn str into int   
+    servingSize = int(servingSize)
+
+    # serves 12 people
+
+    # pineapple (whole)
+    pineapple = math.ceil(servingSize * (1/12)) 
+
+    # strawberries (pounds)
+    strawberries = servingSize * (1/12)
+
+    # kiwi (whole)
+    kiwi = math.ceil(servingSize * (3/12))
+
+    # grapes (cups)
+    grapes = servingSize * (2/12)
+
+    # blueberries (pints)
+    blueberries = servingSize * (1/12)
+
+    # mandarin oranges (whole)
+    mandarin = math.ceil(servingSize * (3/12))
+
+
+
+
+    
+    # if necessary, use Python's ceiling function to round up
+    # display the final results and be sure to include the unit!!!
+    # for example, 5 ounces of banana, 5 cups of banana, or 5 whole bananas
+    print("You will need " + str(pineapple) + " whole pineapples")
+    print("You will need " + str(round(strawberries, 2 )) + " pounds of strawberries")
+    print("You will need " + str(kiwi) + " whole kiwis")
+    print("You will need " + str(round(grapes, 2 )) + " cups of grapes")
+    print("You will need " + str(round(blueberries, 2 )) + " pints of blueberries")
+    print("You will need " + str(mandarin) + " mandarin oranges")
+
+main()
